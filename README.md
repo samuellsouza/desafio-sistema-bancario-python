@@ -1,5 +1,12 @@
-﻿# Meu Projeto | Criando um Sistema Bancário com Python
+﻿# Meu Projeto | Sistema Bancário em Python
 
-## Projeto 
+## Sobre o Projeto
 
-Criando um Sistema Bancário com Python oferece uma experiência prática de desenvolvimento de software financeiro. Os participantes construirão um sistema completo, abordando funcionalidades como criação de contas, transações e segurança. É uma oportunidade para aprimorar habilidades de programação Python e compreender conceitos financeiros e de segurança.
+Este projeto visa desenvolver um sistema bancário completo utilizando Python, proporcionando experiência prática em desenvolvimento de software financeiro. Durante o desenvolvimento, serão abordadas funcionalidades essenciais como:
+
+- Criação e gerenciamento de contas
+- Processamento de transações
+- Implementação de segurança
+- Boas práticas de programação
+
+É uma excelente oportunidade para aprimorar habilidades em Python e compreender conceitos fundamentais de sistemas financeiros e segurança de dados.
